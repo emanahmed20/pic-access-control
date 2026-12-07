@@ -26,6 +26,16 @@ Misr University for Science and Technology (MUST), 2026.
 - Push buttons: three for the digits, one for reset
 - Breadboard prototype with discrete resistors
 
+## Project photos
+
+### Breadboard prototype
+
+![Breadboard prototype](./breadboard.jpg)
+
+### Circuit schematic
+
+![Circuit schematic](./schematic.png)
+
 ## Software and tools
 
 - Firmware written in C with mikroC PRO for PIC
@@ -36,7 +46,8 @@ Misr University for Science and Technology (MUST), 2026.
 
 - `main.c` - the firmware
 - `README.md` - this file
-- photos of the working prototype
+- `breadboard.jpg` - breadboard prototype photo
+- `schematic.png` - circuit schematic
 
 ## Notes
 
