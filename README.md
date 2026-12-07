@@ -34,7 +34,7 @@ Misr University for Science and Technology (MUST), 2026.
 
 ### Circuit schematic
 
-![Circuit schematic](./schematic.png)
+![Circuit schematic](./schematic.jpg)
 
 ## Software and tools
 
@@ -47,7 +47,7 @@ Misr University for Science and Technology (MUST), 2026.
 - `main.c` - the firmware
 - `README.md` - this file
 - `breadboard.jpg` - breadboard prototype photo
-- `schematic.png` - circuit schematic
+- `schematic.jpg` - circuit schematic
 
 ## Notes
 
